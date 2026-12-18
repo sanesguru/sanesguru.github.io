@@ -1,0 +1,69 @@
+{
+    "sekolah": {
+        "nama": "SMP NU Manbaul Huda Purwodadi",
+        "jenjang": "smp",
+        "npsn": "",
+        "akreditasi": "",
+        "motto": "",
+        "deskripsi": "",
+        "logo": null,
+        "favicon": null,
+        "kepala_sekolah": {
+            "nama": "",
+            "foto": null,
+            "sambutan": ""
+        },
+        "statistik": []
+    },
+    "kontak": {
+        "alamat": "",
+        "telepon": "",
+        "whatsapp_ppdb": "",
+        "whatsapp_prefill": "",
+        "email": "",
+        "peta": "",
+        "sosial": {}
+    },
+    "tampilan": {
+        "tema": "pelita",
+        "warna_utama": "#14213D",
+        "warna_aksen": "#0F766E",
+        "hero": {
+            "judul": "SMP NU Manbaul Huda Purwodadi",
+            "subjudul": "Selamat datang di situs resmi SMP NU Manbaul Huda Purwodadi",
+            "tombol_label": "",
+            "tombol_url": "",
+            "gambar": null
+        },
+        "og_gambar": null,
+        "blok_aktif": []
+    },
+    "pengumuman_cepat": {
+        "aktif": false
+    },
+    "menu_utama": [
+        {
+            "label": "Beranda",
+            "url": "/",
+            "external": false,
+            "children": []
+        },
+        {
+            "label": "Berita",
+            "url": "/categories/berita/",
+            "external": false,
+            "children": []
+        }
+    ],
+    "integrasi": {
+        "client_uuid": "c74d4f53-1ab1-4bb8-ad43-87865d42ee2a",
+        "endpoint_formulir": "https://webkarsa.id/f/c74d4f53-1ab1-4bb8-ad43-87865d42ee2a",
+        "endpoint_statistik": "https://webkarsa.id/t",
+        "ppdb_mode": "internal",
+        "ppdb_google_form_url": "",
+        "gsc_verification": ""
+    },
+    "tema_opsi": {
+        "pelita": {}
+    }
+}

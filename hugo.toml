@@ -1,0 +1,16 @@
+# Dibuat otomatis oleh Web Karsa. Jangan diedit manual; perubahan akan tertimpa saat terbit.
+baseURL = "https://spenuda.webkarsa.id/"
+languageCode = "id-ID"
+defaultContentLanguage = "id"
+title = "SMP NU Manbaul Huda Purwodadi"
+theme = ["pelita", "dasar"]
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[params]
+  description = ""
